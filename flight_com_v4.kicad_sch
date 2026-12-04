@@ -5390,7 +5390,7 @@
 	)
 	(symbol
 		(lib_id "v4:Adafruit_LSMD6SOX")
-		(at 317.5 162.56 270)
+		(at 262.89 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5401,7 +5401,7 @@
 		(fields_autoplaced yes)
 		(uuid "790a8779-eaed-4c1e-9ba7-91368966423f")
 		(property "Reference" "S1"
-			(at 317.5 146.05 90)
+			(at 262.89 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5411,7 +5411,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 317.5 162.56 0)
+			(at 262.89 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5421,7 +5421,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 317.5 162.56 0)
+			(at 262.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5432,7 +5432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 317.5 162.56 0)
+			(at 262.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5443,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 317.5 162.56 0)
+			(at 262.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
