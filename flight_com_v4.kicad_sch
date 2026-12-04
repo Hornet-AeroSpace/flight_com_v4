@@ -4865,7 +4865,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
-		(at 381 45.72 0)
+		(at 223.52 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4876,7 +4876,7 @@
 		(fields_autoplaced yes)
 		(uuid "37b66054-2a50-4212-904d-8446c8c1cb1f")
 		(property "Reference" "J1"
-			(at 381 22.86 0)
+			(at 223.52 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4886,7 +4886,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0_14P"
-			(at 381 25.4 0)
+			(at 223.52 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4896,7 +4896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 384.81 45.72 0)
+			(at 227.33 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,7 +4907,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 384.81 45.72 0)
+			(at 227.33 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +4918,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
-			(at 381 45.72 0)
+			(at 223.52 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5390,7 +5390,7 @@
 	)
 	(symbol
 		(lib_id "v4:Adafruit_LSMD6SOX")
-		(at 262.89 88.9 270)
+		(at 317.5 162.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5401,7 +5401,7 @@
 		(fields_autoplaced yes)
 		(uuid "790a8779-eaed-4c1e-9ba7-91368966423f")
 		(property "Reference" "S1"
-			(at 262.89 72.39 90)
+			(at 317.5 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5411,7 +5411,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 262.89 88.9 0)
+			(at 317.5 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5421,7 +5421,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 88.9 0)
+			(at 317.5 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5432,7 +5432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 88.9 0)
+			(at 317.5 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5443,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 262.89 88.9 0)
+			(at 317.5 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
