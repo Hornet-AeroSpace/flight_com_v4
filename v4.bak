@@ -745,7 +745,7 @@
 			)
 		)
 		(symbol "Adafruit_Ultimate_GPS_v3_1_1"
-			(text "Ultimate_GPS"
+			(text "PA1616D"
 				(at 3.81 10.668 0)
 				(effects
 					(font
