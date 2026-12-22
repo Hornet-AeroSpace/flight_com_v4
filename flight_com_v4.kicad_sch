@@ -3800,6 +3800,199 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "v4:Adafruit_ADXL375"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "S"
+				(at 1.27 1.27 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Adafruit_ADXL375_0_1"
+				(rectangle
+					(start -3.81 -6.35)
+					(end 6.35 8.89)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type color)
+						(color 255 255 194 1)
+					)
+				)
+			)
+			(symbol "Adafruit_ADXL375_1_1"
+				(text "ADXL375"
+					(at 1.524 10.414 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin power_in line
+					(at -6.35 -5.08 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -6.35 5.08 0)
+					(length 2.54)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 7.62 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "v4:Adafruit_BMP390"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4350,7 +4543,7 @@
 				)
 			)
 			(symbol "Adafruit_Ultimate_GPS_v3_1_1"
-				(text "Ultimate_GPS"
+				(text "PA1616D"
 					(at 3.81 10.668 0)
 					(effects
 						(font
@@ -6108,93 +6301,6 @@
 		)
 	)
 	(symbol
-		(lib_id "v4:Adafruit_Ultimate_GPS_v3")
-		(at 270.51 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11708ac3-6207-44dd-978f-69b492c2b7c8")
-		(property "Reference" "S3"
-			(at 281.94 148.4601 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 270.51 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 270.51 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b78c9019-f7eb-4fee-ae4b-84eebfbea693")
-		)
-		(pin "3"
-			(uuid "cd76a6e1-aab7-4c64-8853-bf3c956adad1")
-		)
-		(pin "4"
-			(uuid "0e587c03-40c1-41cd-a243-543e1cc09369")
-		)
-		(pin "1"
-			(uuid "fa66e213-06b4-4127-8a97-5228e3536dbd")
-		)
-		(instances
-			(project "flight_com_v4"
-				(path "/8f226212-3490-4988-bfb3-4de48d90910b"
-					(reference "S3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 241.3 91.44 0)
 		(unit 1)
@@ -6351,6 +6457,99 @@
 			(project "flight_com_v4"
 				(path "/8f226212-3490-4988-bfb3-4de48d90910b"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "v4:Adafruit_ADXL375")
+		(at 295.91 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cf63153-0e6a-4e94-88b5-9b467b91c4ee")
+		(property "Reference" "S4"
+			(at 303.53 149.8571 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 295.91 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 295.91 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aaadfc53-7c5e-4398-90d7-c4608ddc32ca")
+		)
+		(pin "2"
+			(uuid "04ec1837-7b9c-4ee5-ab96-4235eb6cde48")
+		)
+		(pin "3"
+			(uuid "56aa8754-f21f-4674-8959-7db1977ec1b7")
+		)
+		(pin "4"
+			(uuid "29c28f9f-f9ec-4a34-a63f-7d7a11cc2bbd")
+		)
+		(pin "5"
+			(uuid "bd7452b7-a3fb-44fd-b4c9-3d3b70118446")
+		)
+		(pin "6"
+			(uuid "2fa8998a-a1e3-4197-8545-fac1b08814f2")
+		)
+		(instances
+			(project "flight_com_v4"
+				(path "/8f226212-3490-4988-bfb3-4de48d90910b"
+					(reference "S4")
 					(unit 1)
 				)
 			)
@@ -7947,6 +8146,93 @@
 		)
 	)
 	(symbol
+		(lib_id "v4:Adafruit_Ultimate_GPS_v3")
+		(at 273.05 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "877dab02-d1df-4d00-a647-53f1baa83ed2")
+		(property "Reference" "S3"
+			(at 283.21 148.4601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 273.05 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a39509d6-1006-4d8c-8bfe-ac0354cdd8de")
+		)
+		(pin "1"
+			(uuid "22ac5fa4-630e-4b12-9a7e-f32c3a579cee")
+		)
+		(pin "3"
+			(uuid "ce4e1315-1f1d-4070-95e3-61b2ba7c1b9c")
+		)
+		(pin "4"
+			(uuid "2e1ca932-affe-41d4-a851-dc417d89bba4")
+		)
+		(instances
+			(project "flight_com_v4"
+				(path "/8f226212-3490-4988-bfb3-4de48d90910b"
+					(reference "S3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 95.25 111.76 0)
 		(unit 1)
@@ -9362,10 +9648,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c484951c-2b33-4755-9519-a45d304e3fe5")
 		(property "Reference" "S2"
-			(at 250.19 133.35 90)
+			(at 262.636 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
